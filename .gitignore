@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+*.bak
+*.db
+*.sqlite*
+*.pem
+*.key
+*service-account*.json
+*service_account*.json

@@ -1,0 +1,7 @@
+{
+  "batch_id": "15ec9c63-0a06-48e8-9372-9f6e5df49326",
+  "status": "STAGING_VERIFIED",
+  "expected_records": 17467,
+  "table": "erp_sales_staging",
+  "production_modified": false
+}

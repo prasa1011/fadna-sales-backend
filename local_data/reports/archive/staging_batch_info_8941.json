@@ -1,0 +1,21 @@
+{
+  "batch_id": "a3c9945d-319c-47cb-9878-0a978ed3c3a3",
+  "state": "STAGED_PENDING_DB_VERIFICATION",
+  "source_file_hash": "1b63639d2a4156697994a1e333caa23123ef75d7d3d6b8013b4c28ecddcac4e7",
+  "expected_rows": 8941,
+  "uploaded_rows": 8941,
+  "nett_amount": "63935508.2701",
+  "nett_qty": "43234.0000",
+  "channel_counts": {
+    "OTHER": 223,
+    "SALON": 530,
+    "GT": 4684,
+    "INSTITUTE": 13,
+    "ONLINE": 3164,
+    "MT": 327
+  },
+  "month_counts": {
+    "2026-09": 7208,
+    "2026-10": 1733
+  }
+}

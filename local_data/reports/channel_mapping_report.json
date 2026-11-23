@@ -1,0 +1,19 @@
+{
+  "total_rows": 11585,
+  "mapped_rows": 11585,
+  "review_rows": 0,
+  "channels": {
+    "GT": 6146,
+    "MT": 430,
+    "SALON": 648,
+    "ONLINE": 4051,
+    "INSTITUTE": 14,
+    "OTHER": 296,
+    "REVIEW": 0
+  },
+  "review_reasons": {},
+  "files": {
+    "mapped": "C:\\Users\\USER\\Desktop\\App_dashboard\\backend\\local_data\\mapped\\channel_mapped_sales.xlsx",
+    "review": "C:\\Users\\USER\\Desktop\\App_dashboard\\backend\\local_data\\review\\unmapped_sales.xlsx"
+  }
+}

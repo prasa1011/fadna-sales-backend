@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "periods": [
+    "2026-09",
+    "2026-10"
+  ],
+  "rows": {
+    "cleaned": 11585,
+    "mapped": 11585,
+    "review": 0,
+    "mapped_plus_review": 11585,
+    "reconciled": true
+  },
+  "nett_amount": {
+    "cleaned": "81926684.550079926468",
+    "mapped": "81926684.550079926468",
+    "review": "0",
+    "reconciled": true
+  },
+  "nett_qty": {
+    "cleaned": "56286.00000",
+    "mapped": "56286.00000",
+    "review": "0",
+    "reconciled": true
+  },
+  "record_reconciliation": true,
+  "channels": {
+    "OTHER": 296,
+    "SALON": 648,
+    "GT": 6146,
+    "INSTITUTE": 14,
+    "ONLINE": 4051,
+    "MT": 430
+  },
+  "errors": {
+    "cleaned": {},
+    "mapped": {},
+    "review": {}
+  },
+  "exact_duplicate_candidates": {
+    "groups": 0,
+    "extra_rows": 0
+  }
+}

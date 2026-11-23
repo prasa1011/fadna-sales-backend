@@ -1,0 +1,88 @@
+{
+  "match_type": "normalized_product_name_keywords_all",
+  "unmatched_policy": "UNMAPPED",
+  "ambiguous_policy": "REVIEW",
+  "rules": [
+    {
+      "keywords": [
+        "SATINY",
+        "SHAMPOO"
+      ],
+      "target_category": "SATINY SHAMPOO"
+    },
+    {
+      "keywords": [
+        "SATINY",
+        "ACQUA"
+      ],
+      "target_category": "SATINY_ACQUA"
+    },
+    {
+      "keywords": [
+        "MOIST",
+        "CURL",
+        "FEMALE"
+      ],
+      "target_category": "MC-FEMALE"
+    },
+    {
+      "keywords": [
+        "MOIST",
+        "CURL",
+        "MALE"
+      ],
+      "target_category": "MC-MALE"
+    },
+    {
+      "keywords": [
+        "ZEITGAIN",
+        "CREAM"
+      ],
+      "target_category": "ZET-CRE"
+    },
+    {
+      "keywords": [
+        "ZEITGAIN",
+        "CAPSULES"
+      ],
+      "target_category": "ZET-CAP"
+    },
+    {
+      "keywords": [
+        "ORTHO",
+        "SHIELD"
+      ],
+      "target_category": "ORTHO"
+    },
+    {
+      "keywords": [
+        "SATINY",
+        "TOTAL",
+        "HAIR",
+        "SOLUTION"
+      ],
+      "target_category": "SATINY"
+    },
+    {
+      "keywords": [
+        "VERNOLAC"
+      ],
+      "target_category": "VERNOLAC"
+    },
+    {
+      "keywords": [
+        "GLOMIX"
+      ],
+      "target_category": "GLOMIX"
+    },
+    {
+      "keywords": [
+        "TEA"
+      ],
+      "target_category": "TEA"
+    }
+  ],
+  "excluded_product_names": [
+    "MOIST CURL - LEAVE ON CONDITIONER"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "batch_id": "f9f56e63-222b-4e0c-ad2f-b241baf24267",
+  "status": "FAILED_OR_PARTIAL",
+  "expected_records": 8035,
+  "table": "erp_sales_staging",
+  "production_modified": false,
+  "error": "[WinError 10054] An existing connection was forcibly closed by the remote host"
+}

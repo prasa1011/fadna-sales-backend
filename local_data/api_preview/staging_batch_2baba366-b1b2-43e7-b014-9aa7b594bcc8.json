@@ -1,0 +1,8 @@
+{
+  "batch_id": "2baba366-b1b2-43e7-b014-9aa7b594bcc8",
+  "status": "FAILED_OR_PARTIAL",
+  "expected_records": 13601,
+  "table": "erp_sales_staging",
+  "production_modified": false,
+  "error": "Client error '404 Not Found' for url 'https://cdhjlhsphqbfhnrpksew.supabase.co/rest/v1/erp_sales_staging'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+}

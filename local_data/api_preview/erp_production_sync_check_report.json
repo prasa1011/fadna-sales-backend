@@ -1,0 +1,24 @@
+{
+  "status": "DIFFERENCES_FOUND",
+  "period_start": "2026-09-01",
+  "period_end": "2026-10-31",
+  "sources": {
+    "ERP_API_1": {
+      "production_rows": 13468,
+      "preview_rows": 13577,
+      "new_or_changed_row_versions": 109,
+      "missing_or_changed_row_versions": 0,
+      "unchanged_rows": 13468
+    },
+    "ERP_API_2": {
+      "production_rows": 152,
+      "preview_rows": 153,
+      "new_or_changed_row_versions": 1,
+      "missing_or_changed_row_versions": 0,
+      "unchanged_rows": 152
+    }
+  },
+  "production_modified": false,
+  "safe_to_promote": false,
+  "reason": "Read-only comparison only; snapshot completeness and delete safeguards are not yet verified"
+}

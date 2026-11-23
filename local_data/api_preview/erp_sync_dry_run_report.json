@@ -1,0 +1,29 @@
+{
+  "status": "DIFFERENCES_FOUND",
+  "baseline_batch": "874ed5b4-e242-40b1-bb5c-95b4db98d947",
+  "periods": [
+    "2026-09",
+    "2026-10"
+  ],
+  "sources": {
+    "ERP_API_1": {
+      "baseline_rows": 13453,
+      "current_rows": 13468,
+      "unchanged_rows": 13453,
+      "new_or_modified_row_versions": 15,
+      "missing_or_modified_row_versions": 0
+    },
+    "ERP_API_2": {
+      "baseline_rows": 148,
+      "current_rows": 152,
+      "unchanged_rows": 148,
+      "new_or_modified_row_versions": 4,
+      "missing_or_modified_row_versions": 0
+    }
+  },
+  "notes": [
+    "Differences are row-version changes, not definitive add/edit/delete classifications.",
+    "Full snapshot completeness has not been verified by the ERP vendor.",
+    "No Supabase data was modified."
+  ]
+}

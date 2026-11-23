@@ -1,0 +1,27 @@
+{
+  "status": "READY",
+  "mode": "DRY_RUN",
+  "uploaded_rows": 0,
+  "source_file_sha256": "0d4e4e974c575a9bd01eb73857da8d19d690270cfde1c83306f0ff3ef631ca0e",
+  "source_rows": 11585,
+  "valid_rows": 11585,
+  "expected_mapped_rows": 11585,
+  "channel_counts": {
+    "OTHER": 296,
+    "SALON": 648,
+    "GT": 6146,
+    "INSTITUTE": 14,
+    "ONLINE": 4051,
+    "MT": 430
+  },
+  "month_counts": {
+    "2026-09": 7208,
+    "2026-10": 4377
+  },
+  "errors": {},
+  "notes": [
+    "No data has been uploaded.",
+    "Source document-line identity still requires a safe repeat-import strategy.",
+    "A new XLSX export must not be blindly appended to existing sales transactions."
+  ]
+}

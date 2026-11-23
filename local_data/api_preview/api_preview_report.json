@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "periods": [
+    "2026-09",
+    "2026-10",
+    "2026-11"
+  ],
+  "sources": {
+    "ERP_API_1": {
+      "counts": {
+        "raw": 121063,
+        "outside_period": 101157,
+        "cleaned": 18900,
+        "mapped": 18900,
+        "channel_OTHER": 325,
+        "excluded_rep": 167,
+        "channel_GT": 10634,
+        "channel_SALON": 981,
+        "channel_MT": 655,
+        "zero_amount": 839,
+        "channel_ONLINE": 6277,
+        "channel_INSTITUTE": 28,
+        "excluded_total": 102163
+      },
+      "amounts": {
+        "cleaned_amount": "131030790.7150299167880000000",
+        "mapped_amount": "131030790.7150299167880000000",
+        "review_amount": "0"
+      },
+      "quantities": {
+        "cleaned_qty": "88737.00000",
+        "mapped_qty": "88737.00000",
+        "review_qty": "0"
+      }
+    },
+    "ERP_API_2": {
+      "counts": {
+        "raw": 26722,
+        "outside_period": 24752,
+        "excluded_rep": 1758,
+        "cleaned": 200,
+        "mapped": 200,
+        "channel_INSTITUTE": 11,
+        "channel_OTHER": 181,
+        "channel_SALON": 6,
+        "zero_amount": 12,
+        "channel_ONLINE": 2,
+        "excluded_total": 26522
+      },
+      "amounts": {
+        "cleaned_amount": "2120682.8189000000000000000",
+        "mapped_amount": "2120682.8189000000000000000",
+        "review_amount": "0"
+      },
+      "quantities": {
+        "cleaned_qty": "521.00000",
+        "mapped_qty": "521.00000",
+        "review_qty": "0"
+      }
+    }
+  },
+  "failures": [],
+  "review_issues": [],
+  "supabase_modified": false
+}

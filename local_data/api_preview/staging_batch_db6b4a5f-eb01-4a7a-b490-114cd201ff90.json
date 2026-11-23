@@ -1,0 +1,8 @@
+{
+  "batch_id": "db6b4a5f-eb01-4a7a-b490-114cd201ff90",
+  "status": "FAILED_OR_PARTIAL",
+  "expected_records": 17033,
+  "table": "erp_sales_staging",
+  "production_modified": false,
+  "error": "Server error '500 Internal Server Error' for url 'https://cdhjlhsphqbfhnrpksew.supabase.co/rest/v1/erp_sales_staging?select=source_system%2Cnett_amount&import_batch_id=eq.db6b4a5f-eb01-4a7a-b490-114cd201ff90&order=id.asc&limit=1000&offset=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/500"
+}

@@ -1,0 +1,550 @@
+{
+  "source": "Google Sheets",
+  "quantity_unit": "units",
+  "fetched_at": "2026-10-13T06:07:45.122713+00:00",
+  "summary": {
+    "company_target_qty": 51011,
+    "unit_count": 26,
+    "product_count": 11,
+    "channel_count": 5,
+    "warning_count": 5
+  },
+  "channels": {
+    "GT": {
+      "units": 7,
+      "target_qty": 23334
+    },
+    "MT": {
+      "units": 11,
+      "target_qty": 19329
+    },
+    "SALON": {
+      "units": 6,
+      "target_qty": 3908
+    },
+    "ONLINE": {
+      "units": 1,
+      "target_qty": 3413
+    },
+    "INSTITUTE": {
+      "units": 1,
+      "target_qty": 1027
+    }
+  },
+  "products": {
+    "TEA": 22312,
+    "ORTHO": 8556,
+    "SATINY": 10138,
+    "SATINY_ACQUA": 2026,
+    "MC-MALE": 1059,
+    "MC-FEMALE": 1059,
+    "VERNOLAC": 303,
+    "ZET-CAP": 1601,
+    "ZET-CRE": 1613,
+    "SATINY SHAMPOO": 1172,
+    "GLOMIX": 1172
+  },
+  "units": [
+    {
+      "unit_code": "Rep-THARAKA",
+      "channel": "GT",
+      "target_qty": 2564,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1370,
+        "ORTHO": 494,
+        "SATINY": 353,
+        "SATINY_ACQUA": 70,
+        "MC-MALE": 37,
+        "MC-FEMALE": 37,
+        "VERNOLAC": 23,
+        "ZET-CAP": 49,
+        "ZET-CRE": 49,
+        "SATINY SHAMPOO": 41,
+        "GLOMIX": 41
+      }
+    },
+    {
+      "unit_code": "Rep-DUMINDU",
+      "channel": "GT",
+      "target_qty": 4149,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1373,
+        "ORTHO": 1352,
+        "SATINY": 709,
+        "SATINY_ACQUA": 142,
+        "MC-MALE": 74,
+        "MC-FEMALE": 74,
+        "VERNOLAC": 65,
+        "ZET-CAP": 98,
+        "ZET-CRE": 98,
+        "SATINY SHAMPOO": 82,
+        "GLOMIX": 82
+      }
+    },
+    {
+      "unit_code": "Rep-SAMEERA",
+      "channel": "GT",
+      "target_qty": 3525,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1363,
+        "ORTHO": 884,
+        "SATINY": 640,
+        "SATINY_ACQUA": 128,
+        "MC-MALE": 67,
+        "MC-FEMALE": 67,
+        "VERNOLAC": 52,
+        "ZET-CAP": 88,
+        "ZET-CRE": 88,
+        "SATINY SHAMPOO": 74,
+        "GLOMIX": 74
+      }
+    },
+    {
+      "unit_code": "Rep-SAMANTHA HERATH",
+      "channel": "GT",
+      "target_qty": 2730,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1372,
+        "ORTHO": 468,
+        "SATINY": 455,
+        "SATINY_ACQUA": 91,
+        "MC-MALE": 47,
+        "MC-FEMALE": 47,
+        "VERNOLAC": 18,
+        "ZET-CAP": 63,
+        "ZET-CRE": 63,
+        "SATINY SHAMPOO": 53,
+        "GLOMIX": 53
+      }
+    },
+    {
+      "unit_code": "Rep-VIRAJ DISSANAYAKE",
+      "channel": "GT",
+      "target_qty": 4509,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1367,
+        "ORTHO": 988,
+        "SATINY": 1092,
+        "SATINY_ACQUA": 218,
+        "MC-MALE": 114,
+        "MC-FEMALE": 114,
+        "VERNOLAC": 62,
+        "ZET-CAP": 151,
+        "ZET-CRE": 151,
+        "SATINY SHAMPOO": 126,
+        "GLOMIX": 126
+      }
+    },
+    {
+      "unit_code": "Rep-SANDUN DANANJAYA",
+      "channel": "GT",
+      "target_qty": 3142,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1358,
+        "ORTHO": 572,
+        "SATINY": 622,
+        "SATINY_ACQUA": 124,
+        "MC-MALE": 65,
+        "MC-FEMALE": 65,
+        "VERNOLAC": 20,
+        "ZET-CAP": 86,
+        "ZET-CRE": 86,
+        "SATINY SHAMPOO": 72,
+        "GLOMIX": 72
+      }
+    },
+    {
+      "unit_code": "Rep-PATHUM THARANGA",
+      "channel": "GT",
+      "target_qty": 2715,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1361,
+        "ORTHO": 442,
+        "SATINY": 462,
+        "SATINY_ACQUA": 92,
+        "MC-MALE": 48,
+        "MC-FEMALE": 48,
+        "VERNOLAC": 28,
+        "ZET-CAP": 64,
+        "ZET-CRE": 64,
+        "SATINY SHAMPOO": 53,
+        "GLOMIX": 53
+      }
+    },
+    {
+      "unit_code": "MT-CARGILLS",
+      "channel": "MT",
+      "target_qty": 6045,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 3112,
+        "ORTHO": 1601,
+        "SATINY": 1332,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-KEELLS",
+      "channel": "MT",
+      "target_qty": 3494,
+      "populated_product_cells": 1,
+      "products": {
+        "TEA": 3494,
+        "ORTHO": 0,
+        "SATINY": 0,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-ARPICO",
+      "channel": "MT",
+      "target_qty": 2142,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 1621,
+        "ORTHO": 217,
+        "SATINY": 304,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-LAUGFS",
+      "channel": "MT",
+      "target_qty": 471,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 341,
+        "ORTHO": 63,
+        "SATINY": 67,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-SUPER K",
+      "channel": "MT",
+      "target_qty": 235,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 205,
+        "ORTHO": 17,
+        "SATINY": 13,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-CFC",
+      "channel": "MT",
+      "target_qty": 1850,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 260,
+        "ORTHO": 684,
+        "SATINY": 906,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-LANKA HOS",
+      "channel": "MT",
+      "target_qty": 373,
+      "populated_product_cells": 2,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 167,
+        "SATINY": 206,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-SPAR SL",
+      "channel": "MT",
+      "target_qty": 1556,
+      "populated_product_cells": 2,
+      "products": {
+        "TEA": 1376,
+        "ORTHO": 0,
+        "SATINY": 180,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-NAWALOKA",
+      "channel": "MT",
+      "target_qty": 0,
+      "populated_product_cells": 0,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 0,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "MT-SOFTLOGICMT",
+      "channel": "MT",
+      "target_qty": 1006,
+      "populated_product_cells": 3,
+      "products": {
+        "TEA": 694,
+        "ORTHO": 121,
+        "SATINY": 191,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "SL-SALON",
+      "channel": "SALON",
+      "target_qty": 0,
+      "populated_product_cells": 0,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 0,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "ONLINE",
+      "channel": "ONLINE",
+      "target_qty": 3413,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 1062,
+        "ORTHO": 335,
+        "SATINY": 513,
+        "SATINY_ACQUA": 103,
+        "MC-MALE": 54,
+        "MC-FEMALE": 54,
+        "VERNOLAC": 24,
+        "ZET-CAP": 575,
+        "ZET-CRE": 575,
+        "SATINY SHAMPOO": 59,
+        "GLOMIX": 59
+      }
+    },
+    {
+      "unit_code": "INSTITUTE",
+      "channel": "INSTITUTE",
+      "target_qty": 1027,
+      "populated_product_cells": 11,
+      "products": {
+        "TEA": 583,
+        "ORTHO": 151,
+        "SATINY": 168,
+        "SATINY_ACQUA": 34,
+        "MC-MALE": 18,
+        "MC-FEMALE": 18,
+        "VERNOLAC": 11,
+        "ZET-CAP": 3,
+        "ZET-CRE": 3,
+        "SATINY SHAMPOO": 19,
+        "GLOMIX": 19
+      }
+    },
+    {
+      "unit_code": "MT-MT",
+      "channel": "MT",
+      "target_qty": 2157,
+      "populated_product_cells": 7,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 0,
+        "SATINY_ACQUA": 639,
+        "MC-MALE": 334,
+        "MC-FEMALE": 334,
+        "VERNOLAC": 0,
+        "ZET-CAP": 49,
+        "ZET-CRE": 61,
+        "SATINY SHAMPOO": 370,
+        "GLOMIX": 370
+      }
+    },
+    {
+      "unit_code": "SL-AKISARA RANDIKA",
+      "channel": "SALON",
+      "target_qty": 0,
+      "populated_product_cells": 0,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 0,
+        "SATINY_ACQUA": 0,
+        "MC-MALE": 0,
+        "MC-FEMALE": 0,
+        "VERNOLAC": 0,
+        "ZET-CAP": 0,
+        "ZET-CRE": 0,
+        "SATINY SHAMPOO": 0,
+        "GLOMIX": 0
+      }
+    },
+    {
+      "unit_code": "SL-CHAMAL IVAN",
+      "channel": "SALON",
+      "target_qty": 975,
+      "populated_product_cells": 8,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 481,
+        "SATINY_ACQUA": 96,
+        "MC-MALE": 50,
+        "MC-FEMALE": 50,
+        "VERNOLAC": 0,
+        "ZET-CAP": 94,
+        "ZET-CRE": 94,
+        "SATINY SHAMPOO": 55,
+        "GLOMIX": 55
+      }
+    },
+    {
+      "unit_code": "SL-HIRAN THISARA",
+      "channel": "SALON",
+      "target_qty": 977,
+      "populated_product_cells": 8,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 481,
+        "SATINY_ACQUA": 96,
+        "MC-MALE": 50,
+        "MC-FEMALE": 50,
+        "VERNOLAC": 0,
+        "ZET-CAP": 94,
+        "ZET-CRE": 94,
+        "SATINY SHAMPOO": 56,
+        "GLOMIX": 56
+      }
+    },
+    {
+      "unit_code": "SL-KOLITHA HIRAN SAMARASINGHE",
+      "channel": "SALON",
+      "target_qty": 977,
+      "populated_product_cells": 8,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 481,
+        "SATINY_ACQUA": 96,
+        "MC-MALE": 51,
+        "MC-FEMALE": 51,
+        "VERNOLAC": 0,
+        "ZET-CAP": 93,
+        "ZET-CRE": 93,
+        "SATINY SHAMPOO": 56,
+        "GLOMIX": 56
+      }
+    },
+    {
+      "unit_code": "SL-THUSHANTHA JAYASURIYA",
+      "channel": "SALON",
+      "target_qty": 979,
+      "populated_product_cells": 8,
+      "products": {
+        "TEA": 0,
+        "ORTHO": 0,
+        "SATINY": 482,
+        "SATINY_ACQUA": 97,
+        "MC-MALE": 50,
+        "MC-FEMALE": 50,
+        "VERNOLAC": 0,
+        "ZET-CAP": 94,
+        "ZET-CRE": 94,
+        "SATINY SHAMPOO": 56,
+        "GLOMIX": 56
+      }
+    }
+  ],
+  "warnings": [
+    "Row 17, MT-NAWALOKA: all product targets are blank",
+    "Row 18, MT-SOFTLOGICMT: nonempty values beyond product headers",
+    "Row 19, SL-SALON: all product targets are blank",
+    "Row 23, SL-AKISARA RANDIKA: all product targets are blank",
+    "Row 32: data found without a unit code"
+  ]
+}
